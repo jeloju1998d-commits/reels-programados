@@ -450,7 +450,10 @@ def main():
         except Exception as e:
             fallos += 1  # el flujo sale en rojo y GitHub manda el correo de fallo
             seguidos = datos.get("fallos_seguidos", 0) + 1
-            if tipo in ("historia", "carrusel", "imagen") and seguidos < MAX_EJECUCIONES:
+            # Reels: si Instagram falló al PROCESAR el vídeo (antes de publicar, p. ej. error 2207052),
+            # no hay riesgo de duplicado y se reintenta como las historias (añadido el 03/12/2026).
+            fallo_subida = tipo == "reel" and ("2207052" in str(e) or "ProcessingFailed" in str(e))
+            if (tipo in ("historia", "carrusel", "imagen") or fallo_subida) and seguidos < MAX_EJECUCIONES:
                 # Historias y carruseles: sigue pendiente y se reintenta en la próxima ejecución
                 # (las historias ya publicadas están apuntadas y no se repiten)
                 datos.update(fallos_seguidos=seguidos, ultimo_error=str(e))
