@@ -28,7 +28,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 COLA = Path(__file__).parent / "cola"
-CUENTAS = ("jesuslopezfitness", "jesuss.fitness")
+CUENTAS = ("jesuslopezfitness", "jesuss.fitness", "jylva.app")  # "ambas" solo usa las dos primeras
 RECORTE_VARIANTE = 0.3  # segundos que se quitan del final de los vídeos en la variante
 VIDEO = {".mp4", ".mov", ".m4v"}
 IMAGEN = {".jpg", ".jpeg", ".png", ".webp"}
