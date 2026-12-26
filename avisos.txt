@@ -6,3 +6,4 @@
 2026-12-08 12:18 · 2026-12-08_1215_jesuslopezfitness_hierro-hora-del-dia · ERROR, no se reintenta más: Instagram respondió 500: {"error":{"message":"An unexpected error has occurred. Please retry your request later.","code":2,"type":"OAuthException","is_transient":true,"fbtrace_id":"AWGWApkZKYFcvr805lyM-ow"}}
 2026-12-22 11:09 · 2026-12-22_1100_jesuss-fitness_que-pesa-mas-en-enero · Instagram lo publicó en NORMAL aunque se pidió modo prueba
 2026-12-23 19:53 · 2026-12-23_1945_jesuss-fitness_te-hinchas-al-comer · Instagram lo publicó en NORMAL aunque se pidió modo prueba
+2026-12-26 11:10 · 2026-12-26_1100_jesuss-fitness_siete-tipos-en-tu-gimnasio · Instagram lo publicó en NORMAL aunque se pidió modo prueba
