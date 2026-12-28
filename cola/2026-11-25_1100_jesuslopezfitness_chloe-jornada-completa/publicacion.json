@@ -1,0 +1,33 @@
+{
+  "tipo": "historia",
+  "cuenta": "jesuslopezfitness",
+  "fecha": "2026-11-25 11:00",
+  "archivos": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "estado": "publicado",
+  "publicadas": [
+    {
+      "archivo": "01.jpg",
+      "media_id": "18135245572762276"
+    },
+    {
+      "archivo": "02.jpg",
+      "media_id": "18509497486099397"
+    },
+    {
+      "archivo": "03.jpg",
+      "media_id": "18130914676845957"
+    },
+    {
+      "archivo": "04.jpg",
+      "media_id": "18082032236418935"
+    }
+  ],
+  "media_id": "18082032236418935",
+  "enlace": "",
+  "publicado_el": "2026-11-25 11:46"
+}
